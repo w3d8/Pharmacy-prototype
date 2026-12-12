@@ -1,29 +1,41 @@
-# PHARMACY | فارماسي — Interactive Prototype
+# PHARMACY — Interactive Prototype
 
-This project was designed and developed with the assistance of AI, with my direction, customization, testing, and refinement.
+A responsive pharmacy shopping prototype built with plain HTML, CSS and JavaScript. No frameworks and no backend: everything runs in the browser.
 
-A responsive Arabic-first pharmacy shopping prototype built with plain HTML, CSS, and JavaScript.
+## Features
+- Sign in and create account (demo accounts saved in the browser)
+- Home, shop, categories, product details and search
+- Filter by category and sort by price or name
+- Shopping cart with quantities, wishlist and demo checkout
+- Order confirmation and order tracking
+- Prescription upload preview (the file stays on your device)
+- Light and dark mode
+- Responsive layout for phones, tablets and desktop
 
-## Run on a computer
-1. Extract `PHARMACY.zip`.
-2. Open the `PHARMACY` folder in Visual Studio Code.
-3. Install the **Live Server** extension.
-4. Right-click `index.html` and choose **Open with Live Server**.
+## Tech
+HTML5 · CSS3 · JavaScript (no libraries) · localStorage
 
-You can also open `index.html` directly in a modern browser; Live Server is recommended.
+## Run it
+**Online:** if GitHub Pages is turned on for this repository, open https://w3d8.github.io/Pharmacy-prototype/
 
-## Use on iPhone
-The easiest method is to publish the folder using GitHub Pages:
-1. Create a GitHub repository named `pharmacy-prototype`.
-2. Upload the files in this folder (index.html, styles.css, app.js, README.md) to the repository root.
-3. Open **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**, select **main** and **/(root)**, then Save.
-5. Open the generated Pages URL on your iPhone.
+**On your computer:**
+1. Click **Code → Download ZIP** on this page and extract it.
+2. Open `index.html` in any modern browser.
 
-## Included
-- Home, shop, categories, product detail, search, cart, checkout, confirmation, tracking, prescription demo, account, wishlist, help.
-- Working navigation, product search/filter/sort, cart quantities, wishlist, theme switch, demo checkout, localStorage persistence.
-- Responsive layout for desktop and mobile.
+Tip: in VS Code, the **Live Server** extension reloads the page automatically while you edit.
+
+## Try this
+1. Create a demo account (any email and a password of 4+ characters).
+2. Search for "serum", add it to the cart and change the quantity.
+3. Place a demo order, then open **Track order**.
+4. Switch to dark mode from the ◐ button.
+
+## Files
+| File | Purpose |
+|---|---|
+| `index.html` | Page layout: header, main area and footer |
+| `styles.css` | Design, colours, dark mode and responsive layout |
+| `app.js` | Products, pages, cart, wishlist, accounts and checkout logic |
 
 ## Important
-This is a front-end demonstration only. It does not process payments, create real user accounts, transmit prescription files, provide medical advice, or connect to a backend. Product names, imagery, and prices are demo content.
+This is a front-end demo only. It does not process payments, create real accounts, send prescription files or give medical advice. Product names, images and prices are sample content.
